@@ -89,7 +89,9 @@
   },
   "pnpm": {
     "overrides": {
-      "vite": "6.3.5"
+      "vite": "6.3.5",
+      "react": "19.0.0",
+      "react-dom": "19.0.0"
     }
   }
 }
